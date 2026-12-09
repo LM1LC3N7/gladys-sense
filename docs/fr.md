@@ -106,3 +106,5 @@ l'e-mail, le mot de passe ou un jeton.
 La logique de l'API est portée depuis
 [sense-energy](https://github.com/scottbonline/sense) (MIT, © 2018 Scott
 Belisle), la bibliothèque de l'intégration Sense de Home Assistant.
+
+Sense et son logo sont des marques de Sense Labs, Inc. Cette intégration est non officielle, sans lien avec Sense Labs, Inc. ni approuvée par Sense Labs, Inc.

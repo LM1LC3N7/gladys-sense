@@ -99,3 +99,5 @@ Nothing is logged with the e-mail, the password or a token.
 The API logic is ported from [sense-energy](https://github.com/scottbonline/sense)
 (MIT, © 2018 Scott Belisle), the library of the Home Assistant Sense
 integration.
+
+Sense and its logo are trademarks of Sense Labs, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Sense Labs, Inc.

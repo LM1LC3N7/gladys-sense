@@ -108,6 +108,7 @@
   min); past 240 states a minute the appliance states wait (Gladys takes 300).
 - **The token travels in the WebSocket URL** (Sense's design): the URL is
   never logged and socket error texts are scrubbed.
+- Logo (2026-12-09): official, header of sense.com (Sense-Logo-Registered-trademark.svg); terms (sense.com/legal-2) have no brand-usage rule, only IP ownership by Sense Labs; owner Sense Labs, Inc. read there.
 
 ## Ideas
 
